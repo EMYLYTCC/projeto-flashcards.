@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flashcards ilustrados para conhecer melhor os pinguins.">
+  <title>Mundo dos Pinguins | Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#inicio"><span>❄</span> Pinguim<span class="brand-light">pedia</span></a>
+  <nav aria-label="Navegação principal"><a href="#flashcards">Flashcards</a><a href="#sobre">Sobre</a></nav>
+  <a class="header-btn" href="#flashcards">Explorar <span>↘</span></a>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> UM UNIVERSO GELADO CHEIO DE CURIOSIDADES</p>
+      <h1>Pequenos no gelo.<br><em>Gigantes</em> no mar.</h1>
+      <p class="intro">Entre no mundo dos pinguins! Descubra onde vivem, o que comem e as curiosidades dessas aves incríveis usando cartões interativos.</p>
+      <a class="main-btn" href="#flashcards">Descobrir curiosidades <b>↓</b></a>
+      <div class="hero-caption"><span>✦</span> 6 cartões para explorar <i>•</i> Aprenda brincando</div>
+    </div>
+    <div class="hero-art">
+      <div class="art-glow"></div>
+      <img src="imagens/pinguim-principal.svg" alt="Ilustração de um pinguim em uma paisagem gelada">
+      <div class="sticker sticker-one">Olá, explorador! <span>🐧</span></div>
+      <div class="sticker sticker-two">Mergulho no conhecimento ✦</div>
+    </div>
+  </section>
+
+  <section class="intro-section" id="flashcards">
+    <p class="eyebrow centered">VIRE OS CARTÕES E DESCUBRA</p>
+    <h2>Conheça os <em>pinguins</em></h2>
+    <p class="section-sub">Clique em um cartão para revelar a resposta. Você também pode usar Enter ou a barra de espaço.</p>
+    <div class="cards">
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/habitat.svg" alt="Ilustração de pinguim no gelo"><span class="card-number">01 / HABITAT</span><h3>Onde os pinguins vivem?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">01 / RESPOSTA</span><h3>Em várias regiões do Hemisfério Sul!</h3><p>Vivem principalmente no Hemisfério Sul. Algumas espécies habitam regiões muito frias, enquanto outras vivem em locais de clima mais ameno.</p><span class="back-icon">❄</span></div></div>
+      </article>
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/alimentacao.svg" alt="Ilustração de pinguim e peixes"><span class="card-number">02 / ALIMENTAÇÃO</span><h3>O que eles comem?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">02 / RESPOSTA</span><h3>Peixes, krill e lulas.</h3><p>A alimentação varia conforme a espécie e a região. Eles capturam suas presas durante os mergulhos no mar.</p><span class="back-icon">〰</span></div></div>
+      </article>
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/especies.svg" alt="Ilustração de pinguim"><span class="card-number">03 / ESPÉCIES</span><h3>Todos são iguais?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">03 / RESPOSTA</span><h3>Existem diferentes espécies.</h3><p>Há várias espécies de pinguins, com tamanhos, cores e características diferentes. O pinguim-imperador é o maior deles.</p><span class="back-icon">🐧</span></div></div>
+      </article>
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/familia.svg" alt="Ilustração de dois pinguins"><span class="card-number">04 / FAMÍLIA</span><h3>Como cuidam dos filhotes?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">04 / RESPOSTA</span><h3>Com cuidado e proteção.</h3><p>Em muitas espécies, os pais se revezam na proteção e na alimentação dos filhotes até que eles consigam se desenvolver.</p><span class="back-icon">♡</span></div></div>
+      </article>
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/curiosidades.svg" alt="Ilustração decorativa de pinguim"><span class="card-number">05 / CURIOSIDADE</span><h3>Pinguim é uma ave?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">05 / RESPOSTA</span><h3>Sim! Mas não voa.</h3><p>Os pinguins são aves. Suas asas são adaptadas para funcionar como nadadeiras, ajudando na locomoção dentro da água.</p><span class="back-icon">✦</span></div></div>
+      </article>
+      <article class="flip-card" tabindex="0" role="button" aria-pressed="false">
+        <div class="inner"><div class="side front"><img src="imagens/habitat.svg" alt="Ilustração de paisagem gelada"><span class="card-number">06 / MOVIMENTO</span><h3>Como nadam tão bem?</h3><span class="hint">Toque para descobrir <b>↗</b></span></div><div class="side back"><span class="card-number">06 / RESPOSTA</span><h3>O corpo é adaptado à água.</h3><p>O formato do corpo e as asas em forma de nadadeiras ajudam os pinguins a nadar com agilidade e buscar alimento.</p><span class="back-icon">〰</span></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="bottom-banner" id="sobre">
+    <div><p class="eyebrow">FIM DA EXPLORAÇÃO</p><h2>Curiosidade é o começo<br>de toda descoberta.</h2><p>Continue aprendendo sobre a natureza e os animais que compartilham o nosso planeta.</p></div>
+    <div class="banner-penguin">🐧<span>❄</span></div>
+  </section>
+</main>
+<footer><a class="brand" href="#inicio"><span>❄</span> Pinguim<span class="brand-light">pedia</span></a><p>Projeto de desenvolvimento web · HTML, CSS e JavaScript</p><a href="#inicio">Voltar ao topo ↑</a></footer>
+</body>
+</html>
